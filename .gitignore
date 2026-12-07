@@ -1,0 +1,43 @@
+# ---------- Maven / Java build output ----------
+backend/target/
+target/
+*.class
+*.jar
+*.war
+*.log
+hs_err_pid*
+
+# ---------- Local database (H2 file DB) ----------
+backend/data/
+data/
+*.mv.db
+*.trace.db
+
+# ---------- IntelliJ IDEA ----------
+.idea/
+*.iml
+*.ipr
+*.iws
+out/
+
+# ---------- Eclipse / VS Code / NetBeans ----------
+.classpath
+.project
+.settings/
+.vscode/
+nbproject/
+
+# ---------- Node (if frontend uses npm) ----------
+node_modules/
+npm-debug.log*
+
+# ---------- Secrets / environment ----------
+.env
+.env.*
+application-local.properties
+application-secret.properties
+
+# ---------- OS files ----------
+.DS_Store
+Thumbs.db
+desktop.ini
