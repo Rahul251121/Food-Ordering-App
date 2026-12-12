@@ -101,6 +101,6 @@ Frontend URL: `http://localhost:5500`
 
 ## Author
 
-**T Binit Patra**
+**Rahul Kumar**
 
-GitHub: [TBinitPatra](https://github.com/TBinitPatra)
+GitHub: [Rahul251121](https://github.com/Rahul251121)
