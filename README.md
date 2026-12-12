@@ -51,7 +51,7 @@ maison-food-ordering-system/
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/TBinitPatra/maison-food-ordering-system.git
+git clone https://github.com/Rahul251121/maison-food-ordering-system.git
 cd maison-food-ordering-system
 ```
 
